@@ -1,0 +1,9 @@
+* neues Fahrzeug einbinden
+* Umgebungsobjekte einbinden (Straßenlaternen, Bäume, Häuser, Himmel usw. )
+* Wechsel zwischen Shadern und dynamische Parameter
+* Animationen implementieren
+* Wechsel zwischen perspektivischer und orthographischer Kamera
+* Verwendung von Mipmaps, Normal Maps oder anderen Advanced Textures, oder Texturmatrizen zur Animation.
+* Es wurden ein oder mehrere einfache Konzepte umgesetzt, die über die Inhalte der Praktika hinausgehen, bspw. mehr Lichter, dynamischer Wechsel von Texturen oder Texturkoordinaten und Wrapping Modes, etc
+* Es wurden komplexe Algorithmen umgesetzt, wie bspw. Shadow Mapping, Deferred Shading mit einer oder mehreren Anwendungen.
+
