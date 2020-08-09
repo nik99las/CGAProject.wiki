@@ -7,3 +7,7 @@
 * Es wurden ein oder mehrere einfache Konzepte umgesetzt, die über die Inhalte der Praktika hinausgehen, bspw. mehr Lichter, dynamischer Wechsel von Texturen oder Texturkoordinaten und Wrapping Modes, etc
 * Es wurden komplexe Algorithmen umgesetzt, wie bspw. Shadow Mapping, Deferred Shading mit einer oder mehreren Anwendungen.
 
+## Sterne
+
+1. Hinzufügen von 10 Sternen(erledigt)
+2. Positionieren der Sterne(begonnen)
