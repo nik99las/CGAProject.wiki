@@ -1,4 +1,4 @@
-* neues Fahrzeug einbinden
+neues Fahrzeug einbinden
 
 * Wechsel zwischen Shadern und dynamische Parameter
 * Animationen implementieren
@@ -6,6 +6,10 @@
 * Verwendung von Mipmaps, Normal Maps oder anderen Advanced Textures, oder Texturmatrizen zur Animation.
 * Es wurden ein oder mehrere einfache Konzepte umgesetzt, die über die Inhalte der Praktika hinausgehen, bspw. mehr Lichter, dynamischer Wechsel von Texturen oder Texturkoordinaten und Wrapping Modes, etc
 * Es wurden komplexe Algorithmen umgesetzt, wie bspw. Shadow Mapping, Deferred Shading mit einer oder mehreren Anwendungen.
+
+## neues Fahrzeug einbinden
+1. Polizeiauto eingebunden(erledigt)
+
 
 ## Sterne
 
