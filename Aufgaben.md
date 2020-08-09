@@ -1,5 +1,5 @@
 * neues Fahrzeug einbinden
-* Umgebungsobjekte einbinden (Straßenlaternen, Bäume, Häuser, Himmel usw. )
+
 * Wechsel zwischen Shadern und dynamische Parameter
 * Animationen implementieren
 * Wechsel zwischen perspektivischer und orthographischer Kamera
@@ -11,3 +11,7 @@
 
 1. Hinzufügen von 10 Sternen(erledigt)
 2. Positionieren der Sterne(begonnen)
+
+## Umgebungsobjekte einbinden (Straßenlaternen, Bäume, Häuser, Himmel usw. )
+1. Haus eingebunden(erledigt)
+
