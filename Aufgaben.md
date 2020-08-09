@@ -1,5 +1,3 @@
-neues Fahrzeug einbinden
-
 * Wechsel zwischen Shadern und dynamische Parameter
 * Animationen implementieren
 * Wechsel zwischen perspektivischer und orthographischer Kamera
