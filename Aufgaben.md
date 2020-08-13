@@ -16,4 +16,10 @@
 
 ## Umgebungsobjekte einbinden (Straßenlaternen, Bäume, Häuser, Himmel usw. )
 1. Haus eingebunden(erledigt)
+2. weitere Häuser anlegen für die Umgebung(begonnen)
+
+## Boden ändern
+1. neues PNG erstellen (fertig)
+2. PNG einbinden und an der Umgebung anpassen 
+
 
